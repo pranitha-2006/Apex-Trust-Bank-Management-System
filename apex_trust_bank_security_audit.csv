@@ -1,0 +1,9 @@
+Timestamp,EventType,Severity,Operator,Details,Status
+"18 Nov 2026, 16:39:37","MANUAL_AUDIT_RUN","AUDIT","Guest Operator","Manual integrity verification executed. 14 accounts verified. Total pool: ₹1,268,801.25","Passed"
+"12 Nov 2026, 09:00:14","OPERATOR_AUTH","INFO","SYSTEM","Operator 'priya.nair' authenticated via local branch terminal","Verified"
+"12 Nov 2026, 09:00:15","SESSION_ESTABLISH","INFO","SECURITY_GATEWAY","Issued session token AUTH-TOKEN-ATB-9842 with Tier-3 RBAC","Verified"
+"12 Nov 2026, 09:15:22","INTEGRITY_SCAN","AUDIT","AUTO_SCANNER","Full account balance and journal checksum matched with 0 error","Passed"
+"12 Nov 2026, 09:45:10","HIGH_VALUE_TX","INFO","Priya Nair","High value transfer of ₹85,000.00 posted (ACC-1002 to ACC-1004)","Verified"
+"12 Nov 2026, 10:12:05","DORMANCY_CHECK","WARNING","COMPLIANCE_AGENT","Account ACC-1008 (Divya Sharma) flagged as Inactive / Dormant","Flagged"
+"12 Nov 2026, 10:30:40","ACID_COMMIT","AUDIT","LEDGER_ENGINE","Atomic dual-ledger journal entry validated for batch #2026-11B","Passed"
+"12 Nov 2026, 11:00:02","KEY_ROTATION","INFO","CRYPTO_SERVICE","Session encryption key successfully refreshed per 120-min cycle","Verified"
